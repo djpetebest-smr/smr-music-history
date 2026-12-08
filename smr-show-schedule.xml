@@ -9,14 +9,6 @@
 
 
     <item>
-      <title>The Breakfast Club with DJ Loyd - The Wizard Of Oz</title>
-      <description>The Breakfast Club with DJ Loyd - The Wizard Of Oz from 08:00 to 10:00.</description>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-The-Breakfast-Club-2026-12-08T08-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
       <title>The Morning Mix with DJ Rick Culley</title>
       <description>The Morning Mix with DJ Rick Culley from 10:00 to 12:00.</description>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
@@ -325,6 +317,14 @@
       <description>Sunday Soul &amp; Reggae Show with Paul The Mod from 12:00 to 14:00.</description>
       <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
       <guid isPermaLink="false">smr-Sunday-Soul---Reggae-Show-2026-12-13T12-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>The 70&apos;s Show with Marky Mark</title>
+      <description>The 70&apos;s Show with Marky Mark from 14:00 to 16:00.</description>
+      <pubDate>Sun, 13 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-The-70-s-Show-2026-12-13T14-00-00-000Z</guid>
       <category>Radio Show</category>
     </item>
 
