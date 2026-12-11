@@ -9,70 +9,6 @@
 
 
     <item>
-      <title>The Morning Mix with DJ Rick Culley</title>
-      <description>The Morning Mix with DJ Rick Culley from 10:00 to 12:00.</description>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-The-Morning-Mix-2026-12-10T10-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
-      <title>Dinner Time Disco with Les D</title>
-      <description>Dinner Time Disco with Les D from 12:00 to 14:00.</description>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-Dinner-Time-Disco-2026-12-10T12-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
-      <title>SMR Music Mix with Marv</title>
-      <description>SMR Music Mix with Marv from 14:00 to 15:00.</description>
-      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-SMR-Music-Mix-2026-12-10T14-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
-      <title>Afternoon Memories with SMR DJ</title>
-      <description>Afternoon Memories with SMR DJ from 15:00 to 16:00.</description>
-      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-Afternoon-Memories-2026-12-10T15-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
-      <title>Thirsty Thursday with Missy Chrissy</title>
-      <description>Thirsty Thursday with Missy Chrissy from 16:00 to 18:00.</description>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-Thirsty-Thursday-2026-12-10T16-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
-      <title>Thursday Tunz with Pete Best</title>
-      <description>Thursday Tunz with Pete Best from 18:00 to 20:00.</description>
-      <pubDate>Thu, 10 Dec 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-Thursday-Tunz-2026-12-10T18-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
-      <title>SMR 80s Night with Mark Getz</title>
-      <description>SMR 80s Night with Mark Getz from 20:00 to 22:00.</description>
-      <pubDate>Thu, 10 Dec 2026 20:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-SMR-80s-Night-2026-12-10T20-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
-      <title>The Night Owl with DJ Marv</title>
-      <description>The Night Owl with DJ Marv from 22:00 to 07:00.</description>
-      <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-      <guid isPermaLink="false">smr-The-Night-Owl-2026-12-10T22-00-00-000Z</guid>
-      <category>Radio Show</category>
-    </item>
-
-    <item>
       <title>The Breakfast Club with DJ Loyd - The Wizard Of Oz</title>
       <description>The Breakfast Club with DJ Loyd - The Wizard Of Oz from 08:00 to 10:00.</description>
       <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
@@ -325,6 +261,70 @@
       <description>All Kinds Of Everything with Pete Downes from 18:00 to 20:00.</description>
       <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <guid isPermaLink="false">smr-All-Kinds-Of-Everything-2026-12-15T18-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>Down The Rabbit Hole with DJ Yellams</title>
+      <description>Down The Rabbit Hole with DJ Yellams from 20:00 to 22:00.</description>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-Down-The-Rabbit-Hole-2026-12-15T20-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>The Night Owl with DJ Marv</title>
+      <description>The Night Owl with DJ Marv from 22:00 to 07:00.</description>
+      <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-The-Night-Owl-2026-12-15T22-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>The Breakfast Club with DJ Loyd - The Wizard Of Oz</title>
+      <description>The Breakfast Club with DJ Loyd - The Wizard Of Oz from 08:00 to 10:00.</description>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-The-Breakfast-Club-2026-12-16T08-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>The Morning Mix with DJ Rick Culley</title>
+      <description>The Morning Mix with DJ Rick Culley from 10:00 to 12:00.</description>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-The-Morning-Mix-2026-12-16T10-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>SMR Music Mix with Marv</title>
+      <description>SMR Music Mix with Marv from 12:00 to 15:00.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-SMR-Music-Mix-2026-12-16T12-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>Afternoon Memories with SMR DJ</title>
+      <description>Afternoon Memories with SMR DJ from 15:00 to 16:00.</description>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-Afternoon-Memories-2026-12-16T15-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>American Vintage Chart Show with Louise</title>
+      <description>American Vintage Chart Show with Louise from 18:00 to 20:00.</description>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-American-Vintage-Chart-Show-2026-12-16T18-00-00-000Z</guid>
+      <category>Radio Show</category>
+    </item>
+
+    <item>
+      <title>Anything Goes with Dean &amp; Helpful Joe</title>
+      <description>Anything Goes with Dean &amp; Helpful Joe from 20:00 to 22:00.</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="false">smr-Anything-Goes-2026-12-16T20-00-00-000Z</guid>
       <category>Radio Show</category>
     </item>
 
