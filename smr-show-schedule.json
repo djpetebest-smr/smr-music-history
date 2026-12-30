@@ -98,12 +98,12 @@
 },
        
     {
-      "name": "Thursday Tunz",
+      "name": "The 6 to 8 Show",
       "type": "weekly",
       "day": "thursday",
       "start": "18:00",
       "end": "20:00",
-      "dj": "Missy Chrissy"
+      "dj": "Dave Sangster"
     },
     {
       "name": "SMR 80s Night",
@@ -196,14 +196,7 @@
       "end": "16:00",
       "dj": "Marky Mark"
     },
-    {
-      "name": "Alisons Allsorts",
-      "type": "weekly",
-      "day": "sunday",
-      "start": "16:00",
-      "end": "18:00",
-      "dj": "Alison"
-    },
+    
 
      {
       "name": "The Insanitarium",
@@ -223,12 +216,12 @@
       "dj": "DJ Marky Mark"
     },
     {
-      "name": "Alison's Country Sessions",
+      "name": "Sams Country Jamboree",
       "type": "weekly",
       "day": "monday",
       "start": "20:00",
       "end": "22:00",
-      "dj": "Alison"
+      "dj": "Sam"
     },
 
     {
@@ -239,7 +232,14 @@
       "end": "20:00",
       "dj": "Pete Downes"
     },
-    
+     {
+      "name": "American Vintage Chart Show",
+      "type": "weekly",
+      "day": "sunday",
+      "start": "14:00",
+      "end": "16:00",
+      "dj": "Louise"
+    },
     {
       "name": "Down The Rabbit Hole",
       "type": "weekly",
